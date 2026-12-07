@@ -370,6 +370,6 @@ Unit tests cover agent count, auth, injection detection, citation validation, ro
 
 ---
 
-## Contributing and license
+##  license
 
-No license file is included yet. Add one before sharing the repository publicly (for example MIT or Apache-2.0).
+MIT license.
